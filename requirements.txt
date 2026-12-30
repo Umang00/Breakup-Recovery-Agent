@@ -1,5 +1,5 @@
 # Web Framework
-streamlit==1.44.1
+streamlit==1.65.0
 
 # Image Processing
 pillow==11.1.0
@@ -13,9 +13,9 @@ ddgs
 
 # Configuration Management
 python-decouple==3.8
-PyYAML==6.0.2
+PyYAML==6.0.5
 
 # Analytics & Database
 streamlit-analytics2==0.10.5
-google-cloud-firestore==2.19.0
-google-auth==2.29.0
+google-cloud-firestore==2.34.3
+google-auth==2.63.7
